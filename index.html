@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gayatri Yadav | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img width="90" height="90" alt="Initials GY as profile picture"
+      src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><rect width='90' height='90' fill='orange'/><text x='45' y='57' font-size='34' text-anchor='middle' fill='white'>GY</text></svg>">
+    <h1>Gayatri Ajay Yadav</h1>
+    <p>Student at Arvind Gavali College of Engineering, Satara</p>
+  </header>
+
+  <nav>
+    <button type="button" id="themeBtn">Dark Mode</button>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About</h2>
+      <p>I am an engineering student interested in programming and web development.
+         I am learning how to build clean and accessible web pages.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C</li>
+        <li>HTML (learning)</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article>
+          <img alt="Illustration for portfolio web page project"
+            src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='80'><rect width='200' height='80' fill='teal'/><text x='100' y='48' font-size='22' text-anchor='middle' fill='white'>HTML</text></svg>">
+          <h3>Portfolio Page</h3>
+          <p>This multi-section page built with HTML and CSS.</p>
+        </article>
+        <article>
+          <img alt="Illustration for marks calculator project"
+            src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='80'><rect width='200' height='80' fill='purple'/><text x='100' y='48' font-size='22' text-anchor='middle' fill='white'>Python</text></svg>">
+          <h3>Marks Calculator (planned)</h3>
+          <p>A Python program to calculate totals and percentages.</p>
+        </article>
+        <article>
+          <img alt="Illustration for library system project"
+            src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='80'><rect width='200' height='80' fill='brown'/><text x='100' y='48' font-size='22' text-anchor='middle' fill='white'>Java</text></svg>">
+          <h3>Library System (planned)</h3>
+          <p>A Java program to issue and return books.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <p id="emailMsg" aria-live="polite"></p>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gayatri Ajay Yadav</p>
+  </footer>
+  <button type="button" id="topBtn">&uarr; Back to Top</button>
+  <script src="script.js"></script>
+</body>
+</html>
